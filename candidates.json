@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "candidates": [
     {
       "id": "megagengarex240193",
@@ -43,7 +43,7 @@
       "margin": 59,
       "image_url": "https://cdn.tcgpricelookup.com/cards/1db33592a4a91646.webp",
       "link": "https://www.pricecharting.com/search-products?q=Mega%20Dragonite%20ex%20-%20246/193&type=prices",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "megadragoniteex250193",
@@ -74,20 +74,42 @@
       "set": "M2a: High Class Pack: MEGA Dream ex",
       "rarity": "Special Art Rare",
       "code": "234/193",
-      "raw": 115.29,
-      "psa10": 288.23,
-      "gap": 173,
+      "raw": 114.29,
+      "psa10": 285.73,
+      "gap": 171,
       "mult": 2.5,
       "gem_est": 0.8,
       "fee": 25,
-      "ev": 110,
+      "ev": 109,
       "psa10_est": true,
       "roi": 78,
-      "gem_be": 0.22232414374965506,
+      "gem_be": 0.22347395185686977,
       "margin": 58,
       "image_url": "https://cdn.tcgpricelookup.com/cards/2df3e758142ffe07.webp",
       "link": "https://www.pricecharting.com/search-products?q=Pikachu%20ex%20-%20234/193&type=prices",
       "is_new": false
+    },
+    {
+      "id": "teamrocketsmewtwoex237193",
+      "name": "Team Rocket's Mewtwo ex - 237/193",
+      "game": "pokemon_jp",
+      "set": "M2a: High Class Pack: MEGA Dream ex",
+      "rarity": "Special Art Rare",
+      "code": "237/193",
+      "raw": 63.63,
+      "psa10": 159.08,
+      "gap": 95,
+      "mult": 2.5,
+      "gem_est": 0.8,
+      "fee": 25,
+      "ev": 49,
+      "psa10_est": true,
+      "roi": 56,
+      "gem_be": 0.3290124720818709,
+      "margin": 47,
+      "image_url": "https://cdn.tcgpricelookup.com/cards/1b7e4797dd718dc5.webp",
+      "link": "https://www.pricecharting.com/search-products?q=Team%20Rocket%27s%20Mewtwo%20ex%20-%20237/193&type=prices",
+      "is_new": true
     }
   ]
 }
